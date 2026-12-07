@@ -1,9 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="132" viewBox="0 0 840 132">
-<rect x="0.5" y="0.5" width="839" height="131" fill="#100e1a" stroke="#2a2245"/>
-<path d="M1 15V1H15" fill="none" stroke="#fbbf24" stroke-width="2"/><path d="M825 131H839V117" fill="none" stroke="#fbbf24" stroke-width="2"/>
-<text x="28" y="34" font-family="'SF Mono','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#8b8aa8">SYS.03 / PROJECT</text>
-<text x="812" y="34" text-anchor="end" font-family="'SF Mono','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#fbbf24">● TEAM · HACKATHON</text>
-<text x="28" y="70" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Segoe UI',sans-serif" font-size="19" font-weight="700" fill="#e6edf3">segnal</text>
-<text x="28" y="98" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Segoe UI',sans-serif" font-size="13" fill="#c9c9dc">AI 기반 연주기 냉각수 누수 조기 감지 및 점검 위치 후보 제시 · K-뉴딜 해커톤</text>
-<text x="812" y="98" text-anchor="end" font-family="'SF Mono','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#8b8aa8">python / hackathon</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="318" viewBox="0 0 840 318">
+
+<rect x="0.5" y="0.5" width="839" height="316" fill="#100e1a" stroke="#3b2f63"/>
+<path d="M1 19V1H19" fill="none" stroke="#fbbf24" stroke-width="2"/><path d="M821 1H839V19" fill="none" stroke="#fbbf24" stroke-width="2"/><path d="M1 298V316H19" fill="none" stroke="#fbbf24" stroke-width="2"/><path d="M821 316H839V298" fill="none" stroke="#fbbf24" stroke-width="2"/>
+<text x="28" y="36" font-family="'SF Mono','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#8b8aa8">SYS.03 / PROJECT</text>
+<text x="812" y="36" text-anchor="end" font-family="'SF Mono','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#fbbf24"><tspan>●<animate attributeName="opacity" values="1;0" dur="1s" calcMode="discrete" repeatCount="indefinite"/></tspan> HACKATHON · 4인 · FRONTEND</text>
+<text x="28" y="74" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Segoe UI',sans-serif" font-size="22" font-weight="700" fill="#e6edf3">segnal — 연주기 냉각수 누수 예측 AI</text>
+<text x="28" y="104" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Segoe UI',sans-serif" font-size="14" fill="#c9c9dc">세그먼트별 열화 신호로 다음 정지 전 누수 확률과 원인을 예측하고,</text>
+<text x="28" y="127" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Segoe UI',sans-serif" font-size="14" fill="#c9c9dc">AI가 점검 작업지시서 초안을 써 주는 정비 계획 화면 · K-뉴딜 해커톤</text>
+<rect x="28.5" y="150.5" width="783" height="140" rx="8" fill="#0a0a12" stroke="#2a2245"/>
+<text x="48" y="186" font-family="'SF Mono','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#e6edf3"><tspan fill="#c084fc">const</tspan> <tspan fill="#67e8f9">segnal</tspan> = {</text><text x="68" y="209" font-family="'SF Mono','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#e6edf3">type: <tspan fill="#fbbf24">"Hackathon · 4인"</tspan>, role: <tspan fill="#fbbf24">"Frontend · 연주기 단면도 · 교체 계획 화면 · 다크 테마"</tspan>,</text><text x="68" y="232" font-family="'SF Mono','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#e6edf3">stack: [<tspan fill="#fbbf24">"React"</tspan>, <tspan fill="#fbbf24">"TypeScript"</tspan>, <tspan fill="#fbbf24">"Tailwind CSS"</tspan>],</text><text x="68" y="255" font-family="'SF Mono','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#e6edf3">period: <tspan fill="#fbbf24">"2026.11"</tspan></text><text x="48" y="278" font-family="'SF Mono','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#e6edf3">};</text>
 </svg>
